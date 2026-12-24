@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /admin.html
+Sitemap: https://www.haiyinpackaging.ddnsgeek.com/sitemap.xml
